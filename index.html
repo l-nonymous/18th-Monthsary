@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>18th Monthsary💙</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+font-family: 'Poppins', sans-serif;
+/* Soft blue gradient background */
+background: linear-gradient(135deg, #eaf6ff 0%, #dff2ff 50%, #d0e9ff 100%);
+min-height: 100vh;
+overflow-x: hidden;
+position: relative;
+color: #21334a; /* deep slate-blue text for contrast */
+}
+
+/* Floating Hearts (now blue hearts) */
+.hearts {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+pointer-events: none;
+z-index: 1;
+}
+
+.heart {
+position: absolute;
+color: #9ed7ff; /* pale sky blue hearts */
+font-size: 20px;
+animation: float 6s infinite linear;
+opacity: 0.95;
+}
+
+@keyframes float {
+0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}
+
+/* Header */
+.header {
+text-align: center;
+padding: 60px 20px 30px;
+position: relative;
+z-index: 10;
+margin-bottom: 40px;
+}
+
+.title {
+font-family: 'Dancing Script', cursive;
+font-size: clamp(3rem, 5vw, 8rem);
+font-weight: 700;
+/* Soft blue gradient text */
+background: linear-gradient(45deg, #6fb3ff, #4aa3ff, #2f89ff);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+margin-bottom: 0;
+animation: glow 2s ease-in-out infinite alternate;
+text-shadow: 0 2px 8px rgba(111,179,255,0.35), 0 0 20px rgba(74,163,255,0.18);
+display: inline-block;
+padding: 0 10px;
+}
+
+@keyframes glow {
+from { text-shadow: 0 2px 8px rgba(111,179,255,0.35); }
+to { text-shadow: 0 2px 12px rgba(47,137,255,0.45), 0 0 25px rgba(74,163,255,0.25); }
+}
+
+/* Letter Container */
+.letter-container {
+max-width: 700px;
+margin: 0 auto 120px;
+position: relative;
+z-index: 10;
+}
+
+.letter {
+background: rgba(255, 255, 255, 0.98);
+backdrop-filter: blur(12px);
+border-radius: 30px;
+padding: 50px;
+box-shadow:
+0 15px 40px rgba(0, 0, 0, 0.12),
+0 0 30px rgba(111,179,255,0.12); /* soft blue glow */
+font-family: 'Dancing Script', cursive;
+font-size: 24px;
+line-height: 1.5;
+color: #21334a;
+border: 1px solid rgba(47,137,255,0.08);
+}
+
+/* Greeting – Left aligned but softer */
+.greeting {
+text-align: left;
+margin-bottom: 30px;
+font-size: 1.1em;
+opacity: 0.95;
+}
+
+/* Body – Justified with a bit more breathing space */
+.body {
+text-align: justify;
+margin-bottom: 30px;
+line-height: 1.6;
+}
+
+.body p { margin-bottom: 20px; }
+
+/* Signature – Right aligned */
+.signature {
+text-align: right;
+margin-top: 15px;
+font-size: 26px;
+font-weight: 600;
+color: #2f89ff; /* warm-ish blue for signature */
+}
+
+/* Music Player */
+.music-player {
+position: fixed;
+bottom: 30px;
+left: 50%;
+transform: translateX(-50%);
+background: rgba(255, 255, 255, 0.95);
+backdrop-filter: blur(15px);
+padding: 18px 35px;
+border-radius: 50px;
+display: flex;
+align-items: center;
+gap: 18px;
+box-shadow:
+0 10px 30px rgba(0, 0, 0, 0.18),
+0 0 20px rgba(74,163,255,0.12); /* blue glow */
+z-index: 20;
+cursor: pointer;
+transition: all 0.3s ease;
+border: 1px solid rgba(47,137,255,0.14);
+}
+
+.music-player:hover {
+transform: translateX(-50%) scale(1.06);
+box-shadow:
+0 15px 40px rgba(0, 0, 0, 0.22),
+0 0 30px rgba(47,137,255,0.18);
+}
+
+.play-btn {
+width: 44px;
+height: 44px;
+border-radius: 50%;
+/* Blue gradient button */
+background: linear-gradient(45deg, #6fb3ff, #2f89ff);
+border: none;
+color: white;
+font-size: 18px;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+box-shadow: 0 5px 15px rgba(47,137,255,0.25);
+transition: 0.2s ease;
+}
+
+.play-btn:hover {
+transform: scale(1.05);
+box-shadow: 0 7px 20px rgba(47,137,255,0.35);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+.letter-container { margin: 0 20px 12px; }
+.letter { padding: 35px 25px; font-size: 20px; }
+.header { padding: 40px 20px 20px; margin-bottom: 20px; }
+.greeting, .body, .signature { text-align: center; }
+.title { font-size: clamp(2.5rem, 12vw, 5rem); }
+.music-player { padding: 15px 30px; }
+}
+
+/* Mobile touch / scroll */
+@media (hover: none) {
+body { touch-action: manipulation; }
+.music-player { bottom: 20px; }
+}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+
+<div class="header">
+<h1 class="title">18th Monthsary</h1>
+</div>
+
+<div class="letter-container">
+<div class="letter">
+<div class="greeting">
+My dearest Nadnad,
+</div>
+
+<div class="body">
+<p>Happy 18th Monthsary, baby!!</p>
+
+  <p>Honestly, last night was probably one of the hardest nights for me. I was already thinking about ending us. The constant arguments, misunderstandings, and the way we've been hurting each other lately made me feel exhausted. Parang dumating ako sa point na napagod na lang ako sa lahat. Every time we fix one problem, another one comes, and sometimes it feels like we're just stuck in the same cycle.</p>
+
+  <p>I won't lie, I was really close to giving up.</p>
+
+  <p>But habang iniisip ko lahat kagabi, I found myself looking back at how everything started. Naalala ko yung first days natin, when everything felt so easy. Yung excitement every time we talked, yung mga simpleng bagay na nagpapasaya satin, yung times na kahit walang ginagawa basta magkausap tayo okay na.</p>
+
+  <p>I started remembering all the memories we've made together. The happy moments, the random laughs, the times we were there for each other, and even the moments that seemed small but became special because we experienced them together.</p>
+
+  <p>And while looking back, narealize ko na kahit sobrang gulo na ng situation natin ngayon, I still care about you. I still care about what we have. Siguro that's why kahit sobrang tempted akong sumuko kagabi, I couldn't just throw everything away that easily.</p>
+
+  <p>Hindi ko sinasabi na okay na lahat after this. We both know na may mga bagay pa rin tayong hindi naaayos. May mga nasabi at nagawa tayong pareho na masakit. May mga araw pa rin na mahirap intindihin ang isa't isa. But for some reason, when I thought about losing you completely, it hit different.</p>
+
+  <p>18 months isn't a short time. Ang dami na nating pinagdaanan together. We've seen each other's best sides and worst sides. We've shared so many memories, so many laughs, so many moments that became part of who we are today.</p>
+
+  <p>And kahit na hindi naging perfect yung journey natin, I'm still grateful for every single month, every memory, every lesson, and every moment we've shared.</p>
+
+  <p>Thank you for staying with me through all the good days and even the bad ones. Thank you for the love you've given me, for the patience, and for all the moments na pinasaya mo ako kahit hindi mo alam.</p>
+
+  <p>Kagabi, I almost let us go. But after remembering where we started and everything we've been through, I realized that maybe our story is worth looking back on before making a decision that could end it.</p>
+
+  <p>No matter how messy things have been lately, thank you for staying and choosing us again. I love youuu so much, my nadnad. MWAAAAAA.</p>
+</div>
+
+<div class="signature">
+-your weyang
+</div>
+</div>
+</div>
+
+<!-- Music Player -->
+<div class="music-player" id="musicPlayer">
+<button class="play-btn" id="playBtn">▶️</button>
+<span>Bughaw</span>
+</div>
+
+<audio id="bgMusic" loop>
+<source src="bughaw.mp3" type="audio/mpeg" />
+</audio>
+
+<script>
+// Floating Hearts Animation (hearts changed to blue emoji)
+function createHeart() {
+const heart = document.createElement('div');
+heart.className = 'heart';
+heart.innerHTML = '💙';
+heart.style.left = Math.random() * 100 + '%';
+heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+heart.style.fontSize = (Math.random() * 10 + 15) + 'px';
+document.getElementById('hearts').appendChild(heart);
+setTimeout(() => heart.remove(), 7000);
+}
+setInterval(createHeart, 300);
+
+// Music Player
+const audio = document.getElementById('bgMusic');
+const playBtn = document.getElementById('playBtn');
+const player = document.getElementById('musicPlayer');
+
+let isPlaying = false;
+player.addEventListener('click', () => {
+if (isPlaying) {
+audio.pause();
+playBtn.textContent = '▶️';
+isPlaying = false;
+} else {
+audio.play().catch(() => {});
+playBtn.textContent = '⏸️';
+isPlaying = true;
+}
+});
+
+// Mobile auto-play hint (user gesture required)
+document.addEventListener('click', () => {
+if (!isPlaying && audio.paused) {
+audio.play().catch(() => {});
+}
+}, { once: true });
+
+// Slightly softer touch behavior on mobile
+document.addEventListener('touchmove', (e) => e.preventDefault(), { passive: false });
+</script>
+</body>
+</html>
